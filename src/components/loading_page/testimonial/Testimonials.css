@@ -1,0 +1,145 @@
+.testimonials{
+    /* خلفية باللون بدل الصورة */
+    background: linear-gradient(135deg, #E6F0FF 0%, #FFFFFF 100%);
+    padding: 40px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title .badge{
+    display:inline-block;
+    background-color:#e8f0ff;
+    color:#0052CC;
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:0.75rem;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:20px;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:#1a1a1a;
+    font-weight:700;
+}
+
+.testimonials-carousel{
+    overflow:hidden;
+    width:100%;
+}
+
+.testimonials-container{
+    display:flex;
+    gap:30px;
+    animation:scrollTestimonials 8s linear infinite; /* أسرع الحركة */
+    transform: translateX(100%); /* تبدأ من حدود يمين الشاشة */
+}
+
+.testimonial-card{
+    min-width:60%;
+    min-height:180px; /* طول الكارد أقل */
+    background:white;
+    border-radius:16px;
+    display:flex;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* صورة الشخص */
+.testimonial-left{
+    width:35%;
+}
+
+.author-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* النص */
+.testimonial-right{
+    width:65%;
+    padding:20px; /* تقليل المسافة الداخلية */
+}
+
+.quote-mark{
+    font-size:2.2rem;
+    color:#0052CC;
+    opacity:0.2;
+    margin-bottom:6px;
+}
+
+.testimonial-text{
+    font-size:0.95rem;
+    color:#1a1a1a;
+    line-height:1.6;
+    margin-bottom:12px;
+}
+
+.rating{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:12px;
+}
+
+.stars{
+    display:flex;
+    gap:4px;
+}
+
+.star{
+    font-size:1rem;
+    color:#ddd;
+}
+
+.star.filled{
+    color:#ffc107;
+}
+
+.rating-value{
+    font-weight:600;
+    font-size:0.85rem;
+}
+
+.author-info h4{
+    font-size:0.95rem;
+    margin-bottom:3px;
+}
+
+.author-info p{
+    font-size:0.8rem;
+    color:#777;
+}
+
+/* حركة الشريط */
+@keyframes scrollTestimonials{
+    0%{
+        transform: translateX(100%); /* بداية من يمين الشاشة */
+    }
+    100%{
+        transform: translateX(-100%); /* تختفي عند حدود الشمال */
+    }
+}
+
+/* responsive */
+@media(max-width:768px){
+    .testimonial-card{
+        min-width:100%;
+        flex-direction:column;
+    }
+
+    .testimonial-left{
+        width:100%;
+        height:160px;
+    }
+
+    .testimonial-right{
+        width:100%;
+    }
+}

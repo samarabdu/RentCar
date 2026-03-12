@@ -1,0 +1,156 @@
+.popular-cars {
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px; /* المسافة من تحت باقي أقل */
+    padding: 10px; /* بدل 20px */
+    border-radius: 12px;
+    align-items: center;
+}
+
+.search-input-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 10px 10px;
+    border-radius: 8px;
+    /* border: 1px solid #e0e0e0; */
+    transition: border-color 0.3s ease;
+}
+
+.search-input-wrapper:focus-within {
+    border-color: #0052CC;
+    /* box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.1); */
+}
+
+.location-icon {
+    font-size: 1.2rem;
+    color: #999;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    color: #333;
+    background-color: transparent;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.btn-search {
+    background-color: #0052CC;
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.btn-search:hover {
+    background-color: #0042A0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title .badge {
+    display: inline-block;
+    background-color: #e8f0ff;
+    color: #0052CC;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.loading,
+.error,
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.error {
+    color: #dc3545;
+}
+
+.show-all {
+    text-align: center;
+}
+
+.show-all a {
+    display: inline-block;
+    color: #0052CC; /* اللون الرئيسي */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.3s ease; /* لتطبيق التغيير على اللون والخلفية والحد */
+    padding: 10px 20px;
+    border: 2px solid #0052CC; /* الحدود الزرقاء */
+    border-radius: 8px; /* زوايا مدورة */
+    background-color: transparent; /* خلفية شفافة افتراضيًا */
+}
+
+.show-all a:hover {
+    color: white; 
+    background-color: #0052CC; 
+    border-color: #0042A0; 
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .popular-cars {
+        padding: 60px 0;
+    }
+
+    .search-bar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn-search {
+        width: 100%;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .cars-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+}

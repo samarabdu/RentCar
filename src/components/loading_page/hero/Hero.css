@@ -1,0 +1,349 @@
+/* ====== HERO ====== */
+.hero {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: #ffffff;
+}
+
+/* HEADER */
+.header {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #1572d3;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+.auth {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.signin {
+  cursor: pointer;
+}
+
+.signup {
+  background: #1572d3;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* HERO CONTAINER */
+.hero-container {
+  width: 100%;
+  /* max-width: 100%; */
+  height: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+  position: relative;
+}
+
+/* LEFT */
+.hero-text {
+  width: 30%;
+   /* display: flex;
+  justify-content: center; */
+  align-items: center;
+  /* padding: 50px; */
+  padding-left: 120px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 700;
+  color: #222;
+}
+
+.blue {
+  color: #1572d3;
+  position: relative;
+}
+
+.blue::after {
+  content: "";
+  width: 70px;
+  height: 5px;
+  background: #1572d3;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  border-radius: 5px;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  color: #6b7280;
+  font-size: 18px;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.store-buttons img {
+  height: 45px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.hero-image {
+  width: 70%;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.hero-bg {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  max-width: 100%;
+  height: auto;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+.hero-car {
+  width: 700px;
+  max-width: 100%;
+  position: relative;
+  z-index: 2;
+  animation: carMove 1.5s ease forwards;
+}
+
+/* ANIMATION */
+@keyframes carMove {
+  0% {
+    transform: translateX(500px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+/* ========================= */
+/* RESPONSIVE HERO SECTION */
+/* ========================= */
+
+/* ===== Large Screens ===== */
+@media (max-width: 1200px) {
+
+  .hero-container{
+    padding: 0 40px;
+  }
+
+  .hero-text{
+    width: 45%;
+    padding-left: 40px;
+  }
+
+  .hero-text h1{
+    font-size: 36px;
+  }
+
+  .hero-image{
+    justify-content: flex-end;
+  }
+
+  .hero-car{
+    width: 680px;   /* العربية أكبر */
+  }
+
+}
+
+
+/* ===== Tablets ===== */
+@media (max-width: 992px) {
+
+  .hero-container{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text{
+    width: 80%;
+    padding-left: 0;
+  }
+
+  .hero-text h1{
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hero-text p{
+    font-size: 16px;
+  }
+
+  .store-buttons{
+    justify-content: center;
+  }
+
+  .hero-image{
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-car{
+    width: 520px;
+  }
+
+  .hero-bg{
+    width: 70%;
+    right: auto;
+  }
+
+}
+
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+
+  /* HEADER */
+
+  .header{
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .nav{
+    display: none; /* اخفاء المنيو */
+  }
+
+  .auth{
+    display: none;
+  }
+
+  /* hamburger icon */
+
+  .menu-toggle{
+    width: 28px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .menu-toggle span{
+    height: 3px;
+    width: 100%;
+    background: #333;
+    border-radius: 3px;
+    display: block;
+  }
+
+  /* HERO */
+
+  .hero-container{
+    margin-top: 30px;
+  }
+
+  .hero-text{
+    width: 90%;
+  }
+
+  .hero-text h1{
+    font-size: 28px;
+  }
+
+  .hero-text p{
+    font-size: 15px;
+  }
+
+  .store-buttons{
+    justify-content: center;
+  }
+
+  .store-buttons img{
+    height: 40px;
+  }
+
+  .hero-car{
+    width: 420px;
+  }
+
+}
+
+
+/* ===== Small Mobile ===== */
+@media (max-width: 480px) {
+
+  .hero{
+    padding-top: 20px;
+  }
+
+  .hero-text{
+    width: 95%;
+  }
+
+  .hero-text h1{
+    font-size: 24px;
+  }
+
+  .hero-text p{
+    font-size: 14px;
+  }
+
+  .store-buttons{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .store-buttons img{
+    height: 38px;
+  }
+
+  .hero-car{
+    width: 360px; /* أكبر شوية */
+  }
+
+  .hero-bg{
+    width: 90%;
+  }
+
+  .logo img{
+    width: 80px;
+  }
+
+}
